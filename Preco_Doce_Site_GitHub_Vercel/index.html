@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Calcule quanto custa produzir seus doces e compare os preços por unidade para Pix, cartão e delivery.">
+  <meta name="theme-color" content="#fff9f5">
+  <title>Preço Doce | Kit de precificação de doces</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="shell top">
+    <a class="brand" href="#" aria-label="Preço Doce, início"><span class="brand-mark" aria-hidden="true">✿</span> Preço Doce<span class="brand-dot">.</span></a>
+    <nav aria-label="Navegação principal"><a href="#kit">O kit</a><a href="#simulador">Simulador</a><a href="#comprar">Preço</a></nav>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="principal">
+      <div class="hero-copy">
+        <p class="eyebrow">PARA QUEM VENDE DOCES POR ENCOMENDA</p>
+        <h1 id="principal">Quanto cobrar pelos seus <em>doces?</em></h1>
+        <p class="lead">Calcule o custo de cada unidade, inclua seu tempo e compare quanto cobrar no Pix, no cartão e no delivery.</p>
+        <div class="actions"><a class="button primary" href="https://pay.kiwify.com.br/RQZXdh1">Comprar por R$ 24,90</a><a class="text-link" href="#simulador">Testar o simulador</a></div>
+      </div>
+      <figure class="hero-art">
+        <img src="brigadeiros.webp" width="850" height="1062" alt="Brigadeiros artesanais com granulado de chocolate em uma caixa de confeitaria">
+        <figcaption class="photo-card"><span>Brigadeiro · exemplo</span><strong>R$ 2,46</strong><small>Preço sugerido por unidade no Pix</small></figcaption>
+      </figure>
+    </section>
+    <div class="strip">
+      <ul class="shell"><li>Planilha editável em Excel</li><li>4 fichas de exemplo</li><li>Guia e modelos de orçamento</li></ul>
+    </div>
+    <section class="sim-section shell" id="simulador" aria-labelledby="sim-title">
+      <div class="sim-copy">
+        <p class="eyebrow">SIMULADOR GRATUITO</p>
+        <h2 id="sim-title">Teste com seus números.</h2>
+        <p>Se o lote de brigadeiro custa R$ 41,18 e rende 24 unidades, uma margem de 30% sugere cobrar <strong>R$ 2,46</strong> no Pix sem taxa. Troque os valores e veja o que muda.</p>
+        <p>Use o custo total do lote, incluindo ingredientes, embalagem, seu tempo e demais gastos. A planilha do kit calcula esse total a partir da ficha.</p>
+      </div>
+      <form class="calculator" id="calculadora" autocomplete="off" novalidate>
+        <div class="fields">
+          <label for="custo">Custo total do lote (R$)<input id="custo" name="custo" inputmode="decimal" value="41,18"></label>
+          <label for="rendimento">Rendimento (unidades)<input id="rendimento" name="rendimento" inputmode="numeric" value="24"></label>
+          <label for="margem">Margem desejada (%)<input id="margem" name="margem" inputmode="decimal" value="30"></label>
+          <label for="taxa">Taxa sobre a venda (%)<input id="taxa" name="taxa" inputmode="decimal" value="0"></label>
+        </div>
+        <details>
+          <summary>Incluir taxa fixa por pedido</summary>
+          <div class="fields more">
+            <label for="fixa">Taxa fixa (R$)<input id="fixa" name="fixa" inputmode="decimal" value="0"></label>
+            <label for="pedido">Unidades por pedido<input id="pedido" name="pedido" inputmode="numeric" value="6"></label>
+          </div>
+        </details>
+        <div class="result" aria-live="polite">
+          <div><span>Preço sugerido por unidade</span><output id="preco" for="custo rendimento margem taxa fixa pedido">R$ 2,46</output></div>
+          <div class="unit"><span>Custo por unidade</span><output id="unitario" for="custo rendimento">R$ 1,72</output></div>
+          <p id="erro" class="error" hidden></p>
+        </div>
+        <p class="fine">Estimativa com base nos dados informados. Arredondamento para cima no preço sugerido.</p>
+      </form>
+    </section>
+    <section class="kit-section" id="kit" aria-labelledby="kit-title">
+      <div class="shell">
+        <p class="eyebrow">O QUE VOCÊ RECEBE</p>
+        <h2 id="kit-title">Da ficha ao orçamento.</h2>
+        <div class="kit-grid">
+          <article class="sheet-preview">
+            <img src="planilha.webp" width="1109" height="734" loading="lazy" alt="Aba Preços da planilha Preço Doce, com margem e comparativo para Pix, cartão e delivery">
+            <div class="preview-caption"><strong>Planilha Preço Doce</strong><span>Prévia com dados ilustrativos</span></div>
+          </article>
+          <div class="features">
+            <article><span class="format">XLSX</span><h3>Ficha de custo e preço</h3><p>Compare Pix, cartão e delivery na mesma aba. Vêm quatro exemplos preenchidos, de brigadeiro, brownie, bolo no pote e palha italiana, e uma ficha em branco.</p></article>
+            <article><span class="format">PDF</span><h3>Guia rápido</h3><p>Aprenda a lançar os gastos, medir o rendimento e interpretar a diferença entre custo, piso Pix e preço sugerido.</p></article>
+            <article><span class="format">PDF</span><h3>Mensagens para WhatsApp</h3><p>Adapte os modelos de orçamento, confirmação do pedido e atualização de preço para enviar aos seus clientes.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="shell offer-section" id="comprar" aria-labelledby="offer-title">
+      <div class="offer">
+        <div><p class="eyebrow">KIT DIGITAL</p><h2 id="offer-title">Preço Doce</h2><p>Planilha editável, guia rápido e modelos de mensagem.</p></div>
+        <div class="buy"><span class="offer-price">R$ 24,90</span><span class="payment">Pagamento único</span><a class="button light" href="https://pay.kiwify.com.br/RQZXdh1">Comprar o kit</a></div>
+      </div>
+    </section>
+    <section class="shell faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Dúvidas frequentes</h2>
+      <div>
+        <details><summary>Preciso saber fazer fórmulas?</summary><p>Você preenche as células amarelas. A planilha calcula o custo por unidade e os preços sugeridos automaticamente.</p></details>
+        <details><summary>Quais programas posso usar?</summary><p>A planilha é um arquivo .xlsx. Use o Excel ou um editor compatível com .xlsx e configure o recálculo automático. Os materiais de apoio são arquivos PDF.</p></details>
+        <details><summary>Posso usar para outros doces?</summary><p>Sim. Na ficha em branco, informe o nome do doce, os ingredientes, o rendimento e os custos. Você também pode reaproveitar as fichas de exemplo.</p></details>
+        <details><summary>Como é feita a entrega?</summary><p>Após a confirmação do pagamento, você recebe as instruções de acesso por e-mail. Os três arquivos ficam na área de membros da Kiwify.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><span class="brand"><span class="brand-mark" aria-hidden="true">✿</span> Preço Doce<span class="brand-dot">.</span></span><a href="#principal">Voltar ao início</a></footer>
+</body>
+</html>
